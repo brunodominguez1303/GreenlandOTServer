@@ -50,21 +50,26 @@ if ENABLE_SERVERS then
     --
     Servers_init = {
 
-        -- Local login server
+        -- Local server
         ---
-        -- Configuration for local login server.
+        -- Configuration for local server.
         -- @class table
-        -- @name local_login
-        -- @field port Port used for HTTP connection
-        -- @field protocol Protocol identifier used by the application
-        -- @field httpLogin Enables HTTP-based login on the server
-        -- @field useAuthenticator Enables additional authentication layer
+        -- @name local_server
+        -- @field port TCP port used for connection
+        -- @field protocol Protocol identifier used by the server
+        -- @field httpLogin Indicates if the server allows HTTP login
         --
         ["127.0.0.1"] = {
+<<<<<<< ours
             port = 7172,
             protocol = 860,
             httpLogin = false,
             useAuthenticator = false
+=======
+            port = 7171,
+            protocol = 860,
+            httpLogin = false
+>>>>>>> theirs
         },
 
         -- External server
