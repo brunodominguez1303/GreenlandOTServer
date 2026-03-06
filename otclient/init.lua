@@ -60,16 +60,9 @@ if ENABLE_SERVERS then
         -- @field httpLogin Indicates if the server allows HTTP login
         --
         ["127.0.0.1"] = {
-<<<<<<< ours
-            port = 7172,
-            protocol = 860,
-            httpLogin = false,
-            useAuthenticator = false
-=======
             port = 7171,
             protocol = 860,
             httpLogin = false
->>>>>>> theirs
         },
 
         -- External server
